@@ -1,61 +1,69 @@
-# 💫 About Me:
-👋 Salut, je suis **Akis05**
+# Hi there, I'm Akis 👋
 
-💻 Passionné par le développement logiciel et les nouvelles technologies
+🚀 **Full Stack Developer** · Indie Maker · Building products for SMBs
 
-🚀 J'aime créer des projets innovants, automatiser des tâches et apprendre de nouveaux frameworks
-
-🌱 Actuellement en train d'améliorer mes compétences en :
-- Full Stack Development
-- DevOps & Cloud
-- Cybersecurity
-- Artificial Intelligence
-
-⚡ Toujours prêt à relever de nouveaux défis
-
-
-## 🌐 Socials:
-[![GitHub](https://img.shields.io/badge/GitHub-000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Akis05)
-
-# 💻 Tech Stack:
-
-### Languages
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
-![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)
-![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white)
-
-### Frontend
-![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
-![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
-
-### Backend
-![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white)
-
-### Database
-![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white)
-
-### Tools
-![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
-![Linux](https://img.shields.io/badge/linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white)
-
-# 📊 GitHub Stats:
-
-![](https://github-readme-stats.vercel.app/api?username=Akis05&theme=tokyonight&hide_border=false&include_all_commits=true&count_private=true)
-
-![](https://github-readme-streak-stats.herokuapp.com/?user=Akis05&theme=tokyonight&hide_border=false)
-
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=Akis05&theme=tokyonight&hide_border=false&layout=compact)
-
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=Akis05&theme=tokyonight&no-frame=false&no-bg=false&margin-w=4)
-
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight)
+Passionate full stack developer focused on crafting scalable applications from front to back.
+I work across the whole stack — from pixel-perfect UIs to robust APIs and microservices.
+Currently building **Akis Store**, an all-in-one back-office SaaS for SMBs.
 
 ---
-[![](https://visitcount.itsvg.in/api?id=Akis05&icon=0&color=6)](https://visitcount.itsvg.in)
 
-⭐ From [Akis05](https://github.com/Akis05)
+## 🛠 Tech Stack
+
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
+
+---
+
+## 🚀 Featured Project
+
+<table>
+  <tr>
+    <td width="60">
+      <img src="https://www.akis.store/favicon.ico" width="48" height="48" style="border-radius:8px" alt="Akis Store logo"/>
+    </td>
+    <td>
+      <strong><a href="https://www.akis.store">Akis Store</a></strong> — Le back-office tout-en-un des PME<br/>
+      <sub>Commandes · Ventes · Encaissements · Recouvrement · RH — dans une seule application.</sub>
+    </td>
+  </tr>
+</table>
+
+| 🛒 Commandes | 💰 Encaissements | 📄 Recouvrement | 👥 RH | 📈 Ventes |
+|:---:|:---:|:---:|:---:|:---:|
+| Gestion centralisée | Caisse & paiements | Suivi des créances | Gestion du personnel | Tableau de bord |
+
+> 🌐 **[akis.store](https://www.akis.store)** — Gérez votre PME avec simplicité.
+
+---
+
+## 📊 GitHub Stats
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=Akis05&show_icons=true&theme=tokyonight&hide_border=true" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Akis05&theme=tokyonight&hide_border=true" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Akis05&layout=compact&theme=tokyonight&hide_border=true" />
+</p>
+
+---
+
+## 🌐 Connect with me
+
+[![Website](https://img.shields.io/badge/akis.store-E53E3E?style=for-the-badge&logo=firefox&logoColor=white)](https://www.akis.store)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/YOUR_LINKEDIN)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Akis05)
+[![Gmail](https://img.shields.io/badge/akis.med@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:akis.med@gmail.com)
+
+---
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=Akis05&color=red&style=flat-square&label=Profile+Views" />
+</p>
