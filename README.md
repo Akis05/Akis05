@@ -25,7 +25,7 @@ Currently building **Akis Store**, an all-in-one back-office SaaS for SMBs.
 <table>
   <tr>
     <td width="60">
-      <img src="https://www.akis.store/favicon.ico" width="48" height="48" style="border-radius:8px" alt="Akis Store logo"/>
+      <img src="https://www.akis-store.com/favicon.ico" width="48" height="48" style="border-radius:8px" alt="Akis Store logo"/>
     </td>
     <td>
       <strong><a href="https://www.akis.store">Akis Store</a></strong> — Le back-office tout-en-un des PME<br/>
